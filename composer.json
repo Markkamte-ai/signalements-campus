@@ -1,0 +1,14 @@
+{
+  "name": "campus/signalements",
+  "description": "Application de signalement du campus en PHP orienté objet",
+  "type": "project",
+  "require": {
+    "php": "^8.1",
+    "phpmailer/phpmailer": "^7.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+/.env
+/vendor/
+/.idea/
+/.vscode/
+.DS_Store
+/public/uploads/originals/*
+/public/uploads/thumbs/*
+!/public/uploads/originals/.gitkeep
+!/public/uploads/thumbs/.gitkeep
